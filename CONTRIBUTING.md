@@ -42,7 +42,7 @@ refactor: 提取 stripContextPath 到工具类
 
 ## 开发环境
 
-- JDK 1.8+
+- JDK 17+
 - Maven 3.6+
 - Spring Boot 2.7.x
 - Redis 5.0+（运行示例项目时需要）

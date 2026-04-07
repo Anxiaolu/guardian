@@ -42,7 +42,7 @@
     <!--  参数管理  -->
     <properties>
         <revision>1.10.0</revision>
-        <java.version>1.8</java.version>
+        <java.version>17</java.version>
         <spring-boot.version>2.7.18</spring-boot.version>
         <servlet.version>4.0.1</servlet.version>
         <lombok.version>1.18.30</lombok.version>
@@ -259,6 +259,7 @@
                 <groupId>io.github.biggg-guardian</groupId>
                 <artifactId>guardian-starter-all</artifactId>
                 <version>${revision}</version>
+                <type>pom</type>
             </dependency>
         </dependencies>
     </dependencyManagement>
@@ -272,8 +273,7 @@
                     <artifactId>maven-compiler-plugin</artifactId>
                     <version>3.11.0</version>
                     <configuration>
-                        <source>${java.version}</source>
-                        <target>${java.version}</target>
+                        <release>${java.version}</release>
                         <encoding>${project.build.sourceEncoding}</encoding>
                     </configuration>
                 </plugin>
